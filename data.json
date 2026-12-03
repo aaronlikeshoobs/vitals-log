@@ -123,6 +123,10 @@
     {
       "date": "2026-12-01",
       "value": 172.7
+    },
+    {
+      "date": "2026-12-02",
+      "value": 174.33
     }
   ],
   "bmi": [
@@ -249,6 +253,10 @@
     {
       "date": "2026-12-01",
       "value": 25.52
+    },
+    {
+      "date": "2026-12-02",
+      "value": 25.76
     }
   ],
   "fat_mass": [
@@ -371,6 +379,10 @@
     {
       "date": "2026-12-01",
       "value": 13.81
+    },
+    {
+      "date": "2026-12-02",
+      "value": 13.56
     }
   ],
   "lean_mass": [
@@ -497,6 +509,10 @@
     {
       "date": "2026-12-01",
       "value": 148.85
+    },
+    {
+      "date": "2026-12-02",
+      "value": 150.69
     }
   ],
   "steps": [
@@ -1122,7 +1138,11 @@
     },
     {
       "date": "2026-12-01",
-      "value": 4122.42
+      "value": 4243.65
+    },
+    {
+      "date": "2026-12-02",
+      "value": 6314.49
     }
   ],
   "distance": [
@@ -1748,7 +1768,11 @@
     },
     {
       "date": "2026-12-01",
-      "value": 2.05
+      "value": 2.11
+    },
+    {
+      "date": "2026-12-02",
+      "value": 3.09
     }
   ],
   "active_energy": [
@@ -2286,11 +2310,15 @@
     },
     {
       "date": "2026-11-30",
-      "value": 820.41
+      "value": 722.85
     },
     {
       "date": "2026-12-01",
-      "value": 1251.12
+      "value": 763.59
+    },
+    {
+      "date": "2026-12-02",
+      "value": 863.35
     }
   ],
   "exercise_time": [
@@ -2813,6 +2841,10 @@
     {
       "date": "2026-12-01",
       "value": 99
+    },
+    {
+      "date": "2026-12-02",
+      "value": 91
     }
   ],
   "flights": [
@@ -3398,7 +3430,11 @@
     },
     {
       "date": "2026-12-01",
-      "value": 10.0
+      "value": 11.0
+    },
+    {
+      "date": "2026-12-02",
+      "value": 27.42
     }
   ],
   "walking_speed": [
@@ -4009,6 +4045,10 @@
     {
       "date": "2026-12-01",
       "value": 2.77
+    },
+    {
+      "date": "2026-12-02",
+      "value": 2.58
     }
   ],
   "resting_hr": [
@@ -4506,7 +4546,11 @@
     },
     {
       "date": "2026-12-01",
-      "value": 71
+      "value": 63
+    },
+    {
+      "date": "2026-12-02",
+      "value": 59
     }
   ],
   "hrv": [
@@ -5028,7 +5072,11 @@
     },
     {
       "date": "2026-12-01",
-      "value": 32.14
+      "value": 30.45
+    },
+    {
+      "date": "2026-12-02",
+      "value": 30.94
     }
   ],
   "vo2max": [
@@ -5319,6 +5367,10 @@
     {
       "date": "2026-11-29",
       "value": 41.8
+    },
+    {
+      "date": "2026-12-02",
+      "value": 42.24
     }
   ],
   "cardio_recovery": [
@@ -5557,6 +5609,10 @@
     {
       "date": "2026-11-27",
       "value": 30.01
+    },
+    {
+      "date": "2026-12-02",
+      "value": 30.24
     }
   ],
   "six_min_walk": [
@@ -8946,14 +9002,14 @@
       "elevation_ft": null
     },
     {
-      "id": "78452016-9C89-402F-8EE7-EDA74F288E78",
+      "id": "0737ACD1-FA1F-4127-8D0D-1ACEF2EF929B",
       "date": "2026-12-01",
-      "start": "2026-12-01 09:31:19 -0800",
-      "end": "2026-12-01 09:41:17 -0800",
+      "start": "2026-12-01 09:31:13 -0800",
+      "end": "2026-12-01 09:41:13 -0800",
       "name": "Indoor Cycling",
       "duration_min": 10.0,
-      "distance_mi": null,
-      "calories": 127,
+      "distance_mi": 2.28,
+      "calories": 200,
       "avg_hr": 189,
       "max_hr": 195,
       "elevation_ft": null
@@ -8972,16 +9028,55 @@
       "elevation_ft": null
     },
     {
-      "id": "B1FE9A91-6385-4181-B6D5-D449BBF60CDF",
+      "id": "3AD2CAAA-0284-43E0-A4CD-EB3293A2B7FD",
       "date": "2026-12-01",
-      "start": "2026-12-01 08:12:30 -0800",
-      "end": "2026-12-01 08:17:25 -0800",
+      "start": "2026-12-01 08:12:21 -0800",
+      "end": "2026-12-01 08:17:21 -0800",
       "name": "Indoor Cycling",
-      "duration_min": 4.9,
-      "distance_mi": null,
-      "calories": 25,
-      "avg_hr": 103,
+      "duration_min": 5.0,
+      "distance_mi": 1.21,
+      "calories": 35,
+      "avg_hr": 102,
       "max_hr": 118,
+      "elevation_ft": null
+    },
+    {
+      "id": "3DEC53C1-275C-4489-99CD-C82764498820",
+      "date": "2026-12-02",
+      "start": "2026-12-02 15:20:03 -0800",
+      "end": "2026-12-02 15:40:35 -0800",
+      "name": "Hiking",
+      "duration_min": 20.5,
+      "distance_mi": 1.03,
+      "calories": 117,
+      "avg_hr": 98,
+      "max_hr": 109,
+      "elevation_ft": 186
+    },
+    {
+      "id": "54E0A923-5E4E-4026-9668-470A62D6BC6C",
+      "date": "2026-12-02",
+      "start": "2026-12-02 09:19:04 -0800",
+      "end": "2026-12-02 09:33:52 -0800",
+      "name": "Core Training",
+      "duration_min": 14.8,
+      "distance_mi": null,
+      "calories": 76,
+      "avg_hr": 116,
+      "max_hr": 137,
+      "elevation_ft": null
+    },
+    {
+      "id": "01587477-5FAC-4F57-8326-EE6138831A6C",
+      "date": "2026-12-02",
+      "start": "2026-12-02 08:30:06 -0800",
+      "end": "2026-12-02 09:14:54 -0800",
+      "name": "Indoor Cycling",
+      "duration_min": 44.8,
+      "distance_mi": null,
+      "calories": 366,
+      "avg_hr": 129,
+      "max_hr": 156,
       "elevation_ft": null
     }
   ],
