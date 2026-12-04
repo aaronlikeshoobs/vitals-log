@@ -1142,7 +1142,15 @@
     },
     {
       "date": "2026-12-02",
-      "value": 6314.49
+      "value": 6370.49
+    },
+    {
+      "date": "2026-12-03",
+      "value": 5433.88
+    },
+    {
+      "date": "2026-12-04",
+      "value": 64.0
     }
   ],
   "distance": [
@@ -1772,7 +1780,15 @@
     },
     {
       "date": "2026-12-02",
-      "value": 3.09
+      "value": 3.11
+    },
+    {
+      "date": "2026-12-03",
+      "value": 2.73
+    },
+    {
+      "date": "2026-12-04",
+      "value": 0.03
     }
   ],
   "active_energy": [
@@ -2318,7 +2334,15 @@
     },
     {
       "date": "2026-12-02",
-      "value": 863.35
+      "value": 997.11
+    },
+    {
+      "date": "2026-12-03",
+      "value": 937.87
+    },
+    {
+      "date": "2026-12-04",
+      "value": 3.49
     }
   ],
   "exercise_time": [
@@ -2845,6 +2869,10 @@
     {
       "date": "2026-12-02",
       "value": 91
+    },
+    {
+      "date": "2026-12-03",
+      "value": 112
     }
   ],
   "flights": [
@@ -3434,7 +3462,11 @@
     },
     {
       "date": "2026-12-02",
-      "value": 27.42
+      "value": 28.42
+    },
+    {
+      "date": "2026-12-03",
+      "value": 23.8
     }
   ],
   "walking_speed": [
@@ -4049,6 +4081,10 @@
     {
       "date": "2026-12-02",
       "value": 2.58
+    },
+    {
+      "date": "2026-12-03",
+      "value": 3.0
     }
   ],
   "resting_hr": [
@@ -4550,7 +4586,11 @@
     },
     {
       "date": "2026-12-02",
-      "value": 59
+      "value": 62.0
+    },
+    {
+      "date": "2026-12-03",
+      "value": 60
     }
   ],
   "hrv": [
@@ -5077,6 +5117,10 @@
     {
       "date": "2026-12-02",
       "value": 30.94
+    },
+    {
+      "date": "2026-12-03",
+      "value": 30.78
     }
   ],
   "vo2max": [
@@ -5612,6 +5656,10 @@
     },
     {
       "date": "2026-12-02",
+      "value": 30.24
+    },
+    {
+      "date": "2026-12-03",
       "value": 30.24
     }
   ],
@@ -9067,16 +9115,68 @@
       "elevation_ft": null
     },
     {
-      "id": "01587477-5FAC-4F57-8326-EE6138831A6C",
+      "id": "07AD609F-D7F7-47A5-8315-3052E22BAE1C",
       "date": "2026-12-02",
-      "start": "2026-12-02 08:30:06 -0800",
-      "end": "2026-12-02 09:14:54 -0800",
+      "start": "2026-12-02 08:29:49 -0800",
+      "end": "2026-12-02 09:14:49 -0800",
       "name": "Indoor Cycling",
-      "duration_min": 44.8,
-      "distance_mi": null,
-      "calories": 366,
-      "avg_hr": 129,
+      "duration_min": 45.0,
+      "distance_mi": 12.64,
+      "calories": 499,
+      "avg_hr": 128,
       "max_hr": 156,
+      "elevation_ft": null
+    },
+    {
+      "id": "9BA8D92B-F3D6-4A10-80B4-72D12C7363BF",
+      "date": "2026-12-03",
+      "start": "2026-12-03 13:40:48 -0800",
+      "end": "2026-12-03 14:13:16 -0800",
+      "name": "Outdoor Walk",
+      "duration_min": 32.5,
+      "distance_mi": 1.44,
+      "calories": 170,
+      "avg_hr": 107,
+      "max_hr": 139,
+      "elevation_ft": 80
+    },
+    {
+      "id": "74990843-7295-45BB-B8AA-2574008A2035",
+      "date": "2026-12-03",
+      "start": "2026-12-03 09:34:14 -0800",
+      "end": "2026-12-03 09:49:21 -0800",
+      "name": "Indoor Cycling",
+      "duration_min": 15.1,
+      "distance_mi": null,
+      "calories": 137,
+      "avg_hr": 139,
+      "max_hr": 159,
+      "elevation_ft": null
+    },
+    {
+      "id": "6B67651D-D73B-441E-8B9D-489C59829583",
+      "date": "2026-12-03",
+      "start": "2026-12-03 08:39:47 -0800",
+      "end": "2026-12-03 09:33:21 -0800",
+      "name": "Traditional Strength Training",
+      "duration_min": 53.6,
+      "distance_mi": null,
+      "calories": 346,
+      "avg_hr": 123,
+      "max_hr": 198,
+      "elevation_ft": null
+    },
+    {
+      "id": "B256A54E-2F31-4C03-8CF4-BDAFEC8D1922",
+      "date": "2026-12-03",
+      "start": "2026-12-03 08:29:51 -0800",
+      "end": "2026-12-03 08:34:32 -0800",
+      "name": "Indoor Cycling",
+      "duration_min": 4.7,
+      "distance_mi": null,
+      "calories": 25,
+      "avg_hr": 105,
+      "max_hr": 116,
       "elevation_ft": null
     }
   ],
