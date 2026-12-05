@@ -1150,7 +1150,7 @@
     },
     {
       "date": "2026-12-04",
-      "value": 64.0
+      "value": 6525.75
     }
   ],
   "distance": [
@@ -1788,7 +1788,7 @@
     },
     {
       "date": "2026-12-04",
-      "value": 0.03
+      "value": 3.49
     }
   ],
   "active_energy": [
@@ -2342,7 +2342,7 @@
     },
     {
       "date": "2026-12-04",
-      "value": 3.49
+      "value": 162.49
     }
   ],
   "exercise_time": [
@@ -2873,6 +2873,10 @@
     {
       "date": "2026-12-03",
       "value": 112
+    },
+    {
+      "date": "2026-12-04",
+      "value": 29
     }
   ],
   "flights": [
@@ -3467,6 +3471,10 @@
     {
       "date": "2026-12-03",
       "value": 23.8
+    },
+    {
+      "date": "2026-12-04",
+      "value": 1
     }
   ],
   "walking_speed": [
@@ -4085,6 +4093,10 @@
     {
       "date": "2026-12-03",
       "value": 3.0
+    },
+    {
+      "date": "2026-12-04",
+      "value": 2.75
     }
   ],
   "resting_hr": [
@@ -5121,6 +5133,10 @@
     {
       "date": "2026-12-03",
       "value": 30.78
+    },
+    {
+      "date": "2026-12-04",
+      "value": 62.69
     }
   ],
   "vo2max": [
@@ -9177,6 +9193,19 @@
       "calories": 25,
       "avg_hr": 105,
       "max_hr": 116,
+      "elevation_ft": null
+    },
+    {
+      "id": "9847B151-E1F5-4206-A505-E0D20FC187C3",
+      "date": "2026-12-04",
+      "start": "2026-12-04 06:54:00 -0800",
+      "end": "2026-12-04 07:21:54 -0800",
+      "name": "Traditional Strength Training",
+      "duration_min": 27.9,
+      "distance_mi": null,
+      "calories": 137,
+      "avg_hr": 103,
+      "max_hr": 136,
       "elevation_ft": null
     }
   ],
