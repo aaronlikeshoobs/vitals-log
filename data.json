@@ -127,6 +127,18 @@
     {
       "date": "2026-12-02",
       "value": 174.33
+    },
+    {
+      "date": "2026-12-07",
+      "value": 176.26
+    },
+    {
+      "date": "2026-12-08",
+      "value": 172.99
+    },
+    {
+      "date": "2026-12-10",
+      "value": 171.48
     }
   ],
   "bmi": [
@@ -257,6 +269,18 @@
     {
       "date": "2026-12-02",
       "value": 25.76
+    },
+    {
+      "date": "2026-12-07",
+      "value": 26.05
+    },
+    {
+      "date": "2026-12-08",
+      "value": 25.56
+    },
+    {
+      "date": "2026-12-10",
+      "value": 25.34
     }
   ],
   "fat_mass": [
@@ -383,6 +407,18 @@
     {
       "date": "2026-12-02",
       "value": 13.56
+    },
+    {
+      "date": "2026-12-07",
+      "value": 13.53
+    },
+    {
+      "date": "2026-12-08",
+      "value": 14.76
+    },
+    {
+      "date": "2026-12-10",
+      "value": 13.37
     }
   ],
   "lean_mass": [
@@ -513,6 +549,18 @@
     {
       "date": "2026-12-02",
       "value": 150.69
+    },
+    {
+      "date": "2026-12-07",
+      "value": 152.41
+    },
+    {
+      "date": "2026-12-08",
+      "value": 147.46
+    },
+    {
+      "date": "2026-12-10",
+      "value": 148.55
     }
   ],
   "steps": [
@@ -1158,7 +1206,23 @@
     },
     {
       "date": "2026-12-06",
-      "value": 2493.02
+      "value": 5261.96
+    },
+    {
+      "date": "2026-12-07",
+      "value": 3457.99
+    },
+    {
+      "date": "2026-12-08",
+      "value": 5362.93
+    },
+    {
+      "date": "2026-12-09",
+      "value": 11128.42
+    },
+    {
+      "date": "2026-12-10",
+      "value": 4194.0
     }
   ],
   "distance": [
@@ -1804,7 +1868,23 @@
     },
     {
       "date": "2026-12-06",
-      "value": 1.29
+      "value": 2.64
+    },
+    {
+      "date": "2026-12-07",
+      "value": 1.69
+    },
+    {
+      "date": "2026-12-08",
+      "value": 2.58
+    },
+    {
+      "date": "2026-12-09",
+      "value": 5.52
+    },
+    {
+      "date": "2026-12-10",
+      "value": 2.3
     }
   ],
   "active_energy": [
@@ -2366,7 +2446,23 @@
     },
     {
       "date": "2026-12-06",
-      "value": 146.85
+      "value": 156.54
+    },
+    {
+      "date": "2026-12-07",
+      "value": 810.08
+    },
+    {
+      "date": "2026-12-08",
+      "value": 666.28
+    },
+    {
+      "date": "2026-12-09",
+      "value": 751.8
+    },
+    {
+      "date": "2026-12-10",
+      "value": 640.23
     }
   ],
   "exercise_time": [
@@ -2908,7 +3004,23 @@
     },
     {
       "date": "2026-12-06",
-      "value": 5
+      "value": 9
+    },
+    {
+      "date": "2026-12-07",
+      "value": 96
+    },
+    {
+      "date": "2026-12-08",
+      "value": 95.0
+    },
+    {
+      "date": "2026-12-09",
+      "value": 100.0
+    },
+    {
+      "date": "2026-12-10",
+      "value": 86
     }
   ],
   "flights": [
@@ -3514,7 +3626,23 @@
     },
     {
       "date": "2026-12-06",
-      "value": 4.0
+      "value": 5.0
+    },
+    {
+      "date": "2026-12-07",
+      "value": 7.62
+    },
+    {
+      "date": "2026-12-08",
+      "value": 16.0
+    },
+    {
+      "date": "2026-12-09",
+      "value": 72.77
+    },
+    {
+      "date": "2026-12-10",
+      "value": 1.0
     }
   ],
   "walking_speed": [
@@ -4144,7 +4272,23 @@
     },
     {
       "date": "2026-12-06",
-      "value": 2.82
+      "value": 2.63
+    },
+    {
+      "date": "2026-12-07",
+      "value": 2.04
+    },
+    {
+      "date": "2026-12-08",
+      "value": 2.15
+    },
+    {
+      "date": "2026-12-09",
+      "value": 2.44
+    },
+    {
+      "date": "2026-12-10",
+      "value": 2.56
     }
   ],
   "resting_hr": [
@@ -4659,6 +4803,22 @@
     {
       "date": "2026-12-05",
       "value": 67
+    },
+    {
+      "date": "2026-12-06",
+      "value": 56
+    },
+    {
+      "date": "2026-12-07",
+      "value": 56
+    },
+    {
+      "date": "2026-12-08",
+      "value": 61
+    },
+    {
+      "date": "2026-12-09",
+      "value": 57
     }
   ],
   "hrv": [
@@ -5200,7 +5360,23 @@
     },
     {
       "date": "2026-12-06",
-      "value": 17.8
+      "value": 23.77
+    },
+    {
+      "date": "2026-12-07",
+      "value": 47.77
+    },
+    {
+      "date": "2026-12-08",
+      "value": 34.94
+    },
+    {
+      "date": "2026-12-09",
+      "value": 72.87
+    },
+    {
+      "date": "2026-12-10",
+      "value": 94.94
     }
   ],
   "vo2max": [
@@ -5499,6 +5675,14 @@
     {
       "date": "2026-12-05",
       "value": 42.27
+    },
+    {
+      "date": "2026-12-08",
+      "value": 42.31
+    },
+    {
+      "date": "2026-12-09",
+      "value": 42.85
     }
   ],
   "cardio_recovery": [
@@ -5749,6 +5933,14 @@
     {
       "date": "2026-12-05",
       "value": 30.52
+    },
+    {
+      "date": "2026-12-08",
+      "value": 30.73
+    },
+    {
+      "date": "2026-12-09",
+      "value": 32.79
     }
   ],
   "six_min_walk": [
@@ -9321,6 +9513,136 @@
       "calories": 27,
       "avg_hr": 104,
       "max_hr": 117,
+      "elevation_ft": null
+    },
+    {
+      "id": "B08B0685-1B04-41C0-AE1A-9778CA95AFFE",
+      "date": "2026-12-07",
+      "start": "2026-12-07 09:53:41 -0800",
+      "end": "2026-12-07 10:08:41 -0800",
+      "name": "Indoor Cycling",
+      "duration_min": 15.0,
+      "distance_mi": 4.09,
+      "calories": 183,
+      "avg_hr": 134,
+      "max_hr": 156,
+      "elevation_ft": null
+    },
+    {
+      "id": "D7309ECF-A66F-4326-98EB-DEB2B694B0D1",
+      "date": "2026-12-07",
+      "start": "2026-12-07 08:37:24 -0800",
+      "end": "2026-12-07 09:49:59 -0800",
+      "name": "Traditional Strength Training",
+      "duration_min": 67.5,
+      "distance_mi": null,
+      "calories": 394,
+      "avg_hr": 115,
+      "max_hr": 152,
+      "elevation_ft": null
+    },
+    {
+      "id": "65BD15DA-5A4A-43FC-A97E-9E65BD73FEC3",
+      "date": "2026-12-07",
+      "start": "2026-12-07 08:27:55 -0800",
+      "end": "2026-12-07 08:32:51 -0800",
+      "name": "Indoor Cycling",
+      "duration_min": 4.9,
+      "distance_mi": null,
+      "calories": 31,
+      "avg_hr": 102,
+      "max_hr": 114,
+      "elevation_ft": null
+    },
+    {
+      "id": "79C2D46C-B779-49B2-BC1A-8FB687993946",
+      "date": "2026-12-08",
+      "start": "2026-12-08 15:37:28 -0800",
+      "end": "2026-12-08 16:01:14 -0800",
+      "name": "Outdoor Walk",
+      "duration_min": 23.8,
+      "distance_mi": 1.17,
+      "calories": 122,
+      "avg_hr": 111,
+      "max_hr": 133,
+      "elevation_ft": 190
+    },
+    {
+      "id": "FFEE04B8-8ECF-402E-82E5-3E3AC807CA27",
+      "date": "2026-12-08",
+      "start": "2026-12-08 08:28:37 -0800",
+      "end": "2026-12-08 09:33:32 -0800",
+      "name": "Traditional Strength Training",
+      "duration_min": 60.5,
+      "distance_mi": null,
+      "calories": 378,
+      "avg_hr": 117,
+      "max_hr": 141,
+      "elevation_ft": null
+    },
+    {
+      "id": "CD732D9C-F485-49CD-9977-890B49F6938D",
+      "date": "2026-12-08",
+      "start": "2026-12-08 08:17:31 -0800",
+      "end": "2026-12-08 08:22:06 -0800",
+      "name": "Indoor Cycling",
+      "duration_min": 4.6,
+      "distance_mi": null,
+      "calories": 27,
+      "avg_hr": 99,
+      "max_hr": 105,
+      "elevation_ft": null
+    },
+    {
+      "id": "344C4175-69D3-41E2-8836-A0F5B1097CCD",
+      "date": "2026-12-09",
+      "start": "2026-12-09 08:25:13 -0800",
+      "end": "2026-12-09 10:04:34 -0800",
+      "name": "Hiking",
+      "duration_min": 93.9,
+      "distance_mi": 4.32,
+      "calories": 525,
+      "avg_hr": 114,
+      "max_hr": 147,
+      "elevation_ft": 952
+    },
+    {
+      "id": "BD28D1BA-F647-4C90-BC72-EB32BCAD93B9",
+      "date": "2026-12-10",
+      "start": "2026-12-10 09:09:26 -0800",
+      "end": "2026-12-10 09:24:19 -0800",
+      "name": "Indoor Cycling",
+      "duration_min": 14.9,
+      "distance_mi": null,
+      "calories": 142,
+      "avg_hr": 139,
+      "max_hr": 158,
+      "elevation_ft": null
+    },
+    {
+      "id": "7DD1F388-BDDF-4099-A221-6E235B983C08",
+      "date": "2026-12-10",
+      "start": "2026-12-10 08:00:37 -0800",
+      "end": "2026-12-10 09:08:56 -0800",
+      "name": "Traditional Strength Training",
+      "duration_min": 64.8,
+      "distance_mi": null,
+      "calories": 411,
+      "avg_hr": 119,
+      "max_hr": 158,
+      "elevation_ft": null
+    },
+    {
+      "id": "BA9FAB3E-97DD-4FE4-84A1-5930702F21EC",
+      "date": "2026-12-10",
+      "start": "2026-12-10 07:53:17 -0800",
+      "end": "2026-12-10 07:58:11 -0800",
+      "name": "Indoor Cycling",
+      "duration_min": 4.9,
+      "distance_mi": null,
+      "calories": 29,
+      "avg_hr": 106,
+      "max_hr": 122,
       "elevation_ft": null
     }
   ],
