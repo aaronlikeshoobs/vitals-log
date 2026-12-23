@@ -1318,7 +1318,7 @@
     },
     {
       "date": "2026-12-22",
-      "value": 748.0
+      "value": 8757.55
     }
   ],
   "distance": [
@@ -2028,7 +2028,7 @@
     },
     {
       "date": "2026-12-22",
-      "value": 0.41
+      "value": 4.45
     }
   ],
   "active_energy": [
@@ -2654,7 +2654,7 @@
     },
     {
       "date": "2026-12-22",
-      "value": 42.69
+      "value": 565.29
     }
   ],
   "exercise_time": [
@@ -3257,6 +3257,10 @@
     {
       "date": "2026-12-21",
       "value": 121
+    },
+    {
+      "date": "2026-12-22",
+      "value": 57
     }
   ],
   "flights": [
@@ -3926,7 +3930,7 @@
     },
     {
       "date": "2026-12-22",
-      "value": 2
+      "value": 44.56
     }
   ],
   "walking_speed": [
@@ -4616,7 +4620,7 @@
     },
     {
       "date": "2026-12-22",
-      "value": 2.22
+      "value": 2.46
     }
   ],
   "resting_hr": [
@@ -5194,7 +5198,7 @@
     },
     {
       "date": "2026-12-22",
-      "value": 50
+      "value": 53
     }
   ],
   "hrv": [
@@ -5796,7 +5800,7 @@
     },
     {
       "date": "2026-12-22",
-      "value": 54.81
+      "value": 44.43
     }
   ],
   "vo2max": [
@@ -6119,6 +6123,10 @@
     {
       "date": "2026-12-21",
       "value": 43.99
+    },
+    {
+      "date": "2026-12-22",
+      "value": 44.04
     }
   ],
   "cardio_recovery": [
@@ -6389,6 +6397,10 @@
     {
       "date": "2026-12-21",
       "value": 35.79
+    },
+    {
+      "date": "2026-12-22",
+      "value": 32.74
     }
   ],
   "six_min_walk": [
@@ -10256,6 +10268,32 @@
       "avg_hr": 110,
       "max_hr": 161,
       "elevation_ft": null
+    },
+    {
+      "id": "6FF7C0C4-CC9F-4F77-AE5C-CB79348CC66F",
+      "date": "2026-12-22",
+      "start": "2026-12-22 16:18:12 -0800",
+      "end": "2026-12-22 16:37:21 -0800",
+      "name": "Outdoor Walk",
+      "duration_min": 19.2,
+      "distance_mi": 1.11,
+      "calories": 120,
+      "avg_hr": 108,
+      "max_hr": 132,
+      "elevation_ft": 196
+    },
+    {
+      "id": "2A08DE8C-0C13-4C40-A422-E3C6B6DE247F",
+      "date": "2026-12-22",
+      "start": "2026-12-22 11:12:40 -0800",
+      "end": "2026-12-22 11:32:35 -0800",
+      "name": "Outdoor Walk",
+      "duration_min": 19.9,
+      "distance_mi": 1.04,
+      "calories": 112,
+      "avg_hr": 102,
+      "max_hr": 125,
+      "elevation_ft": 195
     }
   ],
   "total_chol": [
